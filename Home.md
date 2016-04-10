@@ -24,5 +24,5 @@ Dans le cas d'un contrôleur :
 
 Dans le cas d'un manager :
 - rajouter M_
-- Rajouter le nom du manager en majuscule et _ (exemple : ROLE_MEDSTAR_PMSI_M_RUMMCO_OUVRIRRUMMCO
+- Rajouter le nom du manager en majuscule et _ (exemple : ROLE_MEDSTAR_PMSI_M_RUMMCO_OUVRIRRUMMCO)
 
